@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>A little something for Stephanie</title>
+<meta name="claude:search" content="An interactive midnight-blue birthday card website with a capybara mascot, a letter to open, a locked note and a photo gallery.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<div id="bar"></div><div id="load"><div class="ring" data-capy="hat"></div><p>Preparing something special...</p></div>
+<div id="sky"></div>
+<main>
+<section id="s1"><i class="bal a"></i><i class="bal b"></i><i class="bal c"></i>
+<h1>HAPPY 18TH BIRTHDAY, STEPHANIE!</h1><p class="lead">I have a little something for you.</p><p>Well, since it's your special day, I figured you deserved something a little different.</p>
+<div class="row"><div class="capy" data-capy="hat wave"></div><div class="teddy"></div></div><div class="roses"></div>
+<div id="arena"><button id="dodge">CLICK ME IF YOU CAN</button></div>
+<div id="got" hidden><h2>HAHAHA! GOT YOU!</h2><p>Okay, okay. No more games. I actually have something for you.</p><button data-go="s2">LET'S GET STARTED →</button></div></section>
+<section id="s2"><h2>Finally, your letter.</h2><p>Okay, no more distractions. This one's actually for you.</p>
+<div class="row"><div class="env" id="env"><b></b><span>💙</span></div><div class="teddy">✉️</div></div><div class="capy sm" data-capy="✉️"></div>
+<button id="open">OPEN YOUR LETTER</button><article id="letter" class="paper" hidden></article>
+<div class="roses"></div><p>There's More Below...</p><div class="arrow">⌄</div><button data-go="s3">KEEP SCROLLING ↓</button></section>
+<section id="s3"><h2>Wait... One More Thing.</h2><p>Before you leave, there's something else.</p>
+<div id="lock">🔒</div><div class="env" id="env2"><b></b></div><div class="capy sm" data-capy="📜"></div>
+<button id="unlock">UNLOCK THE MESSAGE</button><div id="secret" hidden><p class="paper" id="mys"></p><div class="heart">💙</div><p>That's all... or maybe not?</p><button data-go="s4">THERE'S STILL MORE ↓</button></div><div class="roses"></div></section>
+<section id="s4"><div class="row"><h2>A Few Little Memories</h2><div class="capy sm" data-capy=""></div></div><p>Because some moments deserve a place to stay.</p><div id="gal"></div><p>Thank you for being part of these little moments.</p><div class="arrow">⌄</div>
+</section>
+<section id="s5"><i class="bal a"></i><i class="bal c"></i><h2>Before You Go...</h2><p id="fin" class="fade"></p>
+<div class="row"><div class="capy" data-capy="hat 🎂"></div><div class="teddy"></div></div><div class="roses"></div>
+<h1>HAPPY BIRTHDAY, STEPHANIE!</h1><p>Made with sincerity, just for you.</p><button data-go="s1" id="replay">REPLAY THE EXPERIENCE</button><button id="moon" aria-label="A tiny moon">🌙</button></section>
+</main>
+<div id="say" role="status"></div>
+<div id="player"><button id="play" aria-label="Play or pause music">♪</button><input id="vol" type="range" min="0" max="1" step=".05" value=".5" aria-label="Volume"><button id="mute" aria-label="Mute all sound">🔊</button></div>
+<script src="content.js"></script><script src="app.js"></script></body></html>
